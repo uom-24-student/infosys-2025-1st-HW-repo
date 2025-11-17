@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<title>Μενού Παιχνιδιών</title>
+<style>
+  body {
+    margin:0;
+    height:100vh;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg,#0f1720,#071019);
+    color: #e6eef6;
+  }
+
+  h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .menu {
+    display:flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  button {
+    padding: 12px 20px;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    border-radius: 10px;
+    background: #00d084;
+    color: #06111a;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    transition: transform 0.1s, background 0.2s;
+  }
+
+  button:hover {
+    transform: translateY(-2px);
+    background: #00b06f;
+  }
+
+  p.note {
+    margin-top: 30px;
+    color: #98a0b3;
+    font-size: 14px;
+    text-align:center;
+    max-width: 360px;
+  }
+</style>
+</head>
+<body>
+
+<h1>Μενού Παιχνιδιών</h1>
+
+<div class="menu">
+  <button onclick="location.href='pong.html'">Pong</button>
+  <button onclick="location.href='snake.html'">Snake</button>
+  <button onclick="location.href='tictactoe.html'">Tic-Tac-Toe</button>
+</div>
+
+<p class="note">Επιλέξτε ένα παιχνίδι για να ξεκινήσετε. Κάθε παιχνίδι έχει κουμπί επιστροφής στο μενού.</p>
+
+</body>
+</html>
